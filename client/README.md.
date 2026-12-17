@@ -1,0 +1,46 @@
+# Personal Expense Tracker
+
+A full-stack MERN application to manage personal income and expenses through an interactive dashboard.
+
+## Features
+
+- Add, edit, and delete transactions.
+- Track income and expenses separately.
+- Categorize transactions and select dates.
+- View total income, expenses, and balance.
+- Search, filter, and sort transactions.
+- Filter transactions by month.
+- Visualize financial data using charts.
+- Store transaction data in MongoDB.
+- Form validation and error handling.
+
+## Tech Stack
+
+- **Frontend:** React, Vite, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas
+- **ODM:** Mongoose
+- **API Requests:** Axios
+- **Charts:** Recharts
+
+## Project Structure
+
+```text
+Personal-Expense-Tracker/
+├── client/
+│   └── src/
+├── server/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+├── package.json
+└── README.md
+```
+
+## Project Purpose
+
+This project demonstrates full-stack development skills, REST API integration, database operations, frontend state management, and responsive dashboard development.
+
+## Author
+
+Developed as a Personal Expense Tracker project.
