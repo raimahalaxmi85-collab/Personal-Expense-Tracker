@@ -111,6 +111,36 @@ Open the local frontend URL displayed by Vite, usually `http://localhost:5173`.
 ## Learning Outcomes
 
 This project demonstrates practical experience with MERN stack development, REST API integration, MongoDB database operations, React state management, CRUD functionality, data visualization, and application debugging.
+Screenshots and Demonstration
+
+
+
+AI Development Experience – Code0
+
+I used the Code0 VS Code extension as an AI-assisted development and code-review tool during this project.
+
+Code0 helped me review implementation quality, identify potential issues, understand edge cases, and explore improvements.
+
+Specific Tasks Performed Using Code0
+
+1. Express API Review: Reviewed transaction routes, input validation, HTTP status codes, and error handling.
+2. MongoDB Schema Review: Examined the Mongoose transaction model, required fields, data types, validation rules, and timestamps.
+3. React Frontend Review: Reviewed React component structure, state management, derived values, and frontend error handling.
+4. Runtime and Edge Case Analysis: Examined database connection handling, malformed requests, invalid transaction IDs, date filtering, and chart edge cases.
+
+Code0 was used for reviewing and analyzing the code. Its suggestions were considered during development and review.
+
+Testing
+
+The application was manually tested for:
+
+- Creating transactions.
+- Retrieving transactions from MongoDB.
+- Updating existing transactions.
+- Deleting transactions.
+- Filtering and searching transactions.
+- Dashboard calculations and chart display.
+- Validation and error handling.
 
 ## Author
 
